@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Retro Portfolio
+
+A black and white retro-styled portfolio built with Next.js and shadcn/ui.
+
+## Tech Stack
+
+- **Framework:** Next.js (latest)
+- **UI Library:** shadcn/ui (retro theme)
+- **Styling:** Black & white color scheme
+- **Animations:** Framer Motion / GSAP
+- **3D Elements:** Three.js / React Three Fiber
+
+## Featured Projects
+
+### Local Projects
+- **CryptoSage** - `/Users/user/Documents/hobby/CryptoSage`
+- **Vibe Tattoo** - `/Users/user/Documents/hobby/vibe-tattoo`
+- **Job Scraper** - `/Users/user/Documents/job-scraper`
+
+### GitHub Projects
+- **HealthMind AI** - https://github.com/joshuaarnaez22/healthmind-ai
+- **LMS Project** - https://github.com/joshuaarnaez22/lms-project
+- **Stream Hub** - https://github.com/joshuaarnaez22/stream-hub
+- **Guild Chat** - https://github.com/joshuaarnaez22/guild-chat
+
+## Design Goals
+
+- Retro/vintage aesthetic with modern functionality
+- High contrast black and white theme
+- Smooth animations and micro-interactions
+- 3D elements to stand out from typical portfolios
+- Personal project showcase
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
